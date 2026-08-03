@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="se: https://standardebooks.org/vocab/1.0 rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
+<package xmlns="http://www.idpf.org/2007/opf" dir="ltr" prefix="rdf: http://www.w3.org/1999/02/22-rdf-syntax-ns#" unique-identifier="uid" version="3.0" xml:lang="en-US">
 	<metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
 		<dc:identifier id="uid">https://standardebooks.org/ebooks/dashiell-hammett/continental-op-stories</dc:identifier>
 		<dc:date>2026-02-11T21:15:55Z</dc:date>
@@ -44,12 +44,12 @@
 		<meta id="collection-1" property="belongs-to-collection">Continental Op</meta>
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta property="schema:additionalType">http://schema.org/Collection</meta>
-		<dc:description id="description">A collection of short stories about an unnamed agent of a detective agency in the early 1920s.</dc:description>
-		<meta id="long-description" property="se:long-description" refines="#description">
+		<dc:abstract>A collection of short stories about an unnamed agent of a detective agency in the early 1920s.</dc:abstract>
+		<dc:description>
 			&lt;p&gt;Before there was &lt;a href="https://standardebooks.org/ebooks/dashiell-hammett/the-maltese-falcon"&gt;Sam Spade&lt;/a&gt;, before there was Nick Charles, there was the unnamed operative in the Continental Detective Agency: the &lt;a href="https://standardebooks.org/collections/continental-op"&gt;Continental Op&lt;/a&gt;. It was the Continental Op that, through a series of twenty-eight stories and two novels written in the mid to late 1920s, established &lt;a href="https://standardebooks.org/ebooks/dashiell-hammett"&gt;Dashiel Hammett’s&lt;/a&gt; reputation as one of the finest crime writers of the century.&lt;/p&gt;
 			&lt;p&gt;The Continental Op is of below-average height and above-average weight, but is willing and able to mix it up with whatever ruffians he encounters on his assignments. Those assignments often look benign at first, but turn sinister in a hurry. Although based in San Francisco, the Op’s assignments take him all over California (“The Golden Horseshoe,” “The Gutting of Couffignal”), to Arizona (“Corkscrew”), and even to the Balkans (“This King Business”). Where the Op excels is at listening to a client, witness, or perpetrator, and identifying the inconsistencies and holes in their statements—inconsistencies and holes that readers rarely notice until the Op points them out.&lt;/p&gt;
 			&lt;p&gt;The Continental Op stories, with two exceptions, originally appeared in &lt;i&gt;Black Mask&lt;/i&gt;, the pulp magazine started in 1920 that also launched the careers of Raymond Chandler, Erle Stanley Gardner, and other legendary crime writers.&lt;/p&gt;
-		</meta>
+		</dc:description>
 		<dc:language>en-US</dc:language>
 		<meta property="schema:wordCount">310818</meta>
 		<meta property="schema:educationalLevel">83.25</meta>
